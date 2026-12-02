@@ -1,0 +1,10 @@
+Lizzy Bennet:Longbourn:22:Reading
+Jane Bennet:Longbourn:24:Sewing
+Mr Darcy:Pemberley:28:Fencing
+Charles Bingley:Netherfield:26:Dancing
+Lizzy Smith:London:31:Painting
+Lydia Bennet:Longbourn:16:Shopping
+George Wickham:Meryton:27:Gambling
+Charlotte Lucas:Lucas Lodge:27:Cooking
+Mary Lizzy Jones:Bath:19:Piano
+Kitty Bennet:Longbourn:18:Drawing
